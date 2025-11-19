@@ -3,11 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <title>Tester de expresinoes regulares</title>
 </head>
 <body>
     <div class="container">
-
+        <div class="row">
+            <div class="col">
+                <div class="card mt-4">
+                    <div class="card-body">
+                        <h5 class="card-title">Tester de expresiones regulares</h5>
+                        <div class="form-group">
+                            <label for="in_regex">Expresión regular:</label>
+                            <input type="text" id="in_regex" class="form-control mb-4" placeholder="Ingrese la expresión regular">
+                            <label for="in_cadena">Texto a evaluar:</label>
+                            <textarea id="in_cadena" class="form-control mb-4" rows="6" placeholder="Ingrese el texto aquí"></textarea>
+                            <button id="btn_probar" class="btn btn-primary mb-4">Probar</button>
+                            <h6>Resulatado:</h6>
+                            <p class="card-text" id="out_resultado"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>  
     <script src="./bundle.js"></script>  
 </body>
